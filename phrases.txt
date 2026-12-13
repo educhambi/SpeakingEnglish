@@ -1,0 +1,47 @@
+# level|situation|answers|image
+basic|Greet someone in the morning|Good morning!/Good morning|window.jpg
+basic|Say goodbye|Goodbye!/Bye!/Goodbye/Bye|door.jpg
+basic|Say thank you|Thank you!/Thanks!/Thank you/Thanks|ThanksYou.jpg
+basic|Ask someone's name|What is your name?/What's your name?|talk.jpg
+basic|Say that you are sorry|I'm sorry./I am sorry./Sorry.|IamSorry.jpg
+basic|Say that you do not understand|I don't understand./I do not understand.|ask.jpg
+basic|Ask for help|Can you help me?/Please help me.|PleaseaHelp.jpg
+basic|Say good night|Good night!/Good night|bed.jpg
+basic|Say that you are tired|I'm tired./I am tired.|sleep.jpg
+basic|Say that you like music|I like music./I love music.|listen.jpg
+basic|Ask for a glass of water|Can I have some water, please?/Can I have a glass of water, please?/Water, please.|water.jpg
+basic|Say that this is your house|This is my house./This is my home.|house.jpg
+basic|Say that you like to read|I like to read./I like reading.|read.jpg
+basic|Say that you like to dance|I like to dance./I like dancing.|dance.jpg
+basic|Say that you can sing|I can sing.|sing.jpg
+medium|Ask for the price|How much is this?/How much does it cost?|wallet.jpg
+medium|Order a coffee politely|Can I have a coffee, please?/I would like a coffee, please.|cup.png
+medium|Ask where the bathroom is|Where is the bathroom?/Where is the restroom?|door.jpg
+medium|Ask someone to repeat|Could you repeat that, please?/Can you repeat that, please?/Please repeat that.|listen.jpg
+medium|Say that you are lost|I'm lost./I am lost.|IamLost.jpg
+medium|Ask what time it is|What time is it?/What's the time?|clock.png
+medium|Ask someone to speak slowly|Could you speak more slowly, please?/Can you speak slowly, please?/Please speak slowly.|speak.jpg
+medium|Say that you are hungry|I'm hungry./I am hungry.|eat.jpg
+medium|Ask someone to open the window|Can you open the window, please?/Could you open the window, please?/Please open the window.|window.jpg
+medium|Say that you lost your key|I lost my key./I have lost my key./I've lost my key.|key.jpg
+medium|Ask to borrow a pen|Can I borrow a pen, please?/Could I borrow a pen, please?/May I borrow a pen, please?|pen.jpg
+medium|Ask someone to sit down|Please sit down./Please have a seat./Take a seat, please.|chair.jpg
+medium|Say that you like someone's shirt|I like your shirt./I love your shirt./That's a nice shirt./That is a nice shirt.|shirt.jpg
+medium|Ask to use someone's phone|Can I use your phone, please?/Could I use your phone, please?/May I use your phone, please?|phone.jpg
+medium|Ask someone to turn on the computer|Can you turn on the computer, please?/Could you turn on the computer, please?/Please turn on the computer.|computer.jpg
+medium|Say that you need your glasses|I need my glasses.|glasses.jpg
+medium|Say that your bag is heavy|My bag is heavy./My backpack is heavy.|bag.png
+medium|Say that you are sleepy|I'm sleepy./I am sleepy.|sleep.jpg
+advanced|Ask politely for the bill at a restaurant|Could I have the bill, please?/Can I have the check, please?/Could we have the check, please?|CouldIhaveBill.jpg
+advanced|Say that you will think about it|I'll think about it./I will think about it.|ask.jpg
+advanced|Politely disagree|I'm afraid I disagree./I see your point, but I disagree.|answer.jpg
+advanced|Ask how to get to the station|How do I get to the station?/Could you tell me how to get to the station?|car.jpg
+advanced|Say that you are looking forward to it|I'm looking forward to it./I am looking forward to it.|dance.jpg
+advanced|Offer to help someone|Would you like some help?/Can I help you?/How can I help you?|WouldyouLikeSomeHelp.jpg
+advanced|Say that it is nice to meet someone|It's nice to meet you./Nice to meet you./It is nice to meet you.|ItisNicetoMeetYou.jpg
+advanced|Apologize for being late|Sorry I'm late./Sorry for being late./I'm sorry for being late.|clock.png
+advanced|Ask to borrow someone's phone for a minute|Could I borrow your phone for a minute, please?/Could I borrow your phone for a minute?/Can I borrow your phone for a minute?|phone.jpg
+advanced|Say that you cannot find your glasses|I can't find my glasses./I cannot find my glasses.|glasses.jpg
+advanced|Say that you left your bag at home|I left my bag at home./I have left my bag at home./I've left my bag at home.|bag.png
+advanced|Politely ask someone to close the door|Would you mind closing the door?/Could you close the door, please?/Could you please close the door?|door.jpg
+advanced|Say that you have lost your wallet|I've lost my wallet./I have lost my wallet.|wallet.jpg

@@ -1,0 +1,59 @@
+# level|cue|answers|image
+# BASIC = objects (picture)   MEDIUM = verbs (picture)   ADVANCED = clues (no picture)
+basic||Apple|apple.jpg
+basic||Bag/Backpack|bag.png
+basic||Bed|bed.jpg
+basic||Book|book.jpg
+basic||Car|car.jpg
+basic||Chair|chair.jpg
+basic||Clock/Alarm clock|clock.png
+basic||Computer|computer.jpg
+basic||Cup/Mug/Coffee cup|cup.png
+basic||Door|door.jpg
+basic||Glasses/Eyeglasses|glasses.jpg
+basic||House/Home|house.jpg
+basic||Key|key.jpg
+basic||Pen|pen.jpg
+basic||Phone/Cell phone/Cellphone/Smartphone/Mobile phone|phone.jpg
+basic||Shirt|shirt.jpg
+basic||Table|table.jpg
+basic||Wallet|wallet.jpg
+basic||Water/Glass of water|water.jpg
+basic||Window|window.jpg
+medium||Play|play.jpg
+medium||Eat|eat.jpg
+medium||Read|read.jpg
+medium||Sing|sing.jpg
+medium||Write|write.jpg
+medium||Sleep|sleep.jpg
+medium||Run|run.jpg
+medium||Talk|talk.jpg
+medium||Dance|dance.jpg
+medium||Listen|listen.jpg
+medium||Speak|speak.jpg
+medium||Ask|ask.jpg
+medium||Answer|answer.jpg
+medium||Learn|learn.jpg
+medium||Teach|teach.jpg
+medium||Practice|practice.jpg
+advanced|A doctor for animals|Veterinarian/Vet|Veterinarian.jpg
+advanced|The place where airplanes land|Airport|Airport.jpg
+advanced|To make something better|Improve|Improve.jpg
+advanced|A word for something extremely big|Enormous/Huge/Gigantic|Enormous.jpg
+advanced|The feeling of being very happy|Joy/Happiness|Joy.jpg
+advanced|The opposite of borrow|Lend|Lend.jpg
+advanced|A building where you watch movies|Cinema/Theater/Theatre|Cinema.jpg
+advanced|Not easy, hard to do|Difficult|Difficult.jpg
+advanced|The money you earn from your job|Salary/Wage|Salary.jpg
+advanced|A person you work with|Colleague/Coworker|Colleague.jpg
+advanced|To say sorry|Apologize/Apologise|Apologize.jpg
+advanced|The study of numbers|Mathematics/Math/Maths|Mathematics.jpg
+advanced|You borrow books here|Library|Library.jpg
+advanced|The opposite of hot|Cold|Cold.jpg
+advanced|You wear them on your feet|Shoes|Shoes.jpg
+advanced|The day after Monday|Tuesday|Tuesday.jpg
+advanced|To achieve something you wanted to do|Accomplish/Achieve|Accomplish.jpg
+advanced|It shines in the sky at night|Moon|Moon.jpg
+advanced|The first meal of the day|Breakfast|Breakfast.jpg
+advanced|A person who teaches at school|Teacher|Teacher.jpg
+advanced|Cold white snow falls in this season|Winter|Winter.jpg

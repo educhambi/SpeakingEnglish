@@ -1,0 +1,66 @@
+# Put the words in order.   level|cue (shuffled words)|answers|image
+basic|happy / am / I|I am happy.|dance.jpg
+basic|apples / I / like|I like apples.|apple.jpg
+basic|a teacher / is / She|She is a teacher.|teach.jpg
+basic|a dog / have / I|I have a dog.|Ihaveadog.jpg
+basic|football / plays / He|He plays football.|Heplaysfootball.jpg
+basic|is / Ana / name / My|My name is Ana.|Mynameisana.jpg
+basic|at home / are / They|They are at home.|house.jpg
+basic|English / study / We|We study English.|practice.jpg
+basic|a book / read / I|I read a book.|read.jpg
+basic|with her cat / plays / She|She plays with her cat.|play.jpg
+basic|a key / have / I|I have a key.|key.jpg
+basic|a pen / has / She|She has a pen.|pen.jpg
+basic|is / my phone / This|This is my phone.|phone.jpg
+basic|is / a car / This|This is a car.|car.jpg
+basic|open / The window / is|The window is open.|window.jpg
+basic|water / drink / I|I drink water.|water.jpg
+basic|a shirt / wears / He|He wears a shirt.|shirt.jpg
+basic|in my bed / sleep / I|I sleep in my bed.|bed.jpg
+basic|is / The book / on the table|The book is on the table.|book.jpg
+basic|on the desk / is / The clock|The clock is on the desk.|clock.png
+basic|green / My bag / is|My bag is green.|bag.png
+basic|a computer / use / I|I use a computer.|computer.jpg
+basic|is / brown / My wallet|My wallet is brown.|wallet.jpg
+basic|a chair / sit on / I|I sit on a chair.|chair.jpg
+basic|a cup of coffee / have / I|I have a cup of coffee.|cup.png
+basic|glasses / wear / I|I wear glasses.|glasses.jpg
+basic|is / The door / brown|The door is brown.|door.jpg
+basic|is / She / running|She is running.|run.jpg
+basic|a song / sings / She|She sings a song.|sing.jpg
+basic|is / The table / old|The table is old.|table.jpg
+medium|night / a book / reads / every / She|She reads a book every night./Every night she reads a book.|read.jpg
+medium|to school / walks / He / morning / every|He walks to school every morning./Every morning he walks to school.|Hewalkstoschool.jpg
+medium|listen / to / I / music / like / to|I like to listen to music.|listen.jpg
+medium|is / The / sleeping / cat / on the sofa|The cat is sleeping on the sofa.|Thecatissleepingonthesofa.jpg
+medium|doing / you / are / What|What are you doing?|Whatareyoudoing.jpg
+medium|dinner / we / at seven / eat|We eat dinner at seven./At seven we eat dinner.|eat.jpg
+medium|can / She / very well / sing|She can sing very well.|sing.jpg
+medium|My / lives / sister / in a big city|My sister lives in a big city.|Mysisterlivesinbigcity.jpg
+medium|is / dancing / She / in the living room|She is dancing in the living room.|dance.jpg
+medium|talking / is / on the phone / She|She is talking on the phone.|talk.jpg
+medium|to write / likes / in her notebook / She|She likes to write in her notebook.|write.jpg
+medium|English / the children / teaches / to / She|She teaches English to the children.|teach.jpg
+medium|runs / every morning / She / through the village|She runs through the village every morning./Every morning she runs through the village.|run.jpg
+medium|a question / has / She / about the lesson|She has a question about the lesson.|ask.jpg
+medium|answering / is / a question / She|She is answering a question.|answer.jpg
+medium|for the exam / is / studying / She|She is studying for the exam.|practice.jpg
+medium|to draw / how / learn / We|We learn how to draw.|learn.jpg
+medium|is / in class / sleeping / She|She is sleeping in class.|sleep.jpg
+medium|an old key / found / I|I found an old key.|key.jpg
+medium|every day / a glass of water / drinks / He|He drinks a glass of water every day./Every day he drinks a glass of water.|water.jpg
+medium|in the wardrobe / puts / She / her shirt|She puts her shirt in the wardrobe.|shirt.jpg
+advanced|will / stay / If / we / at home / it rains|If it rains, we will stay at home./We will stay at home if it rains.|window.jpg
+advanced|been / has / to London / never / She|She has never been to London.|Shehasbeentolondon.jpg
+advanced|lived / have / for ten years / I / here|I have lived here for ten years.|house.jpg
+advanced|wish / I / could / I / fly|I wish I could fly.|iwishicouldfly.jpg
+advanced|The / by / book / was / a famous author / written|The book was written by a famous author.|book.jpg
+advanced|that / told / tired / she / me / She / was|She told me that she was tired.|sleep.jpg
+advanced|better / This / is / than / that one / much|This is much better than that one.|Thisismuchbetterthanthatone.jpg
+advanced|finished / you / Have / yet / your homework|Have you finished your homework yet?|practice.jpg
+advanced|been / The door / has / locked / since morning|The door has been locked since morning.|door.jpg
+advanced|my wallet / lost / have / I|I have lost my wallet.|wallet.jpg
+advanced|more money / If / I had / I would / a new computer / buy|If I had more money, I would buy a new computer./I would buy a new computer if I had more money.|computer.jpg
+advanced|for two years / been / learning / have / I / to draw|I have been learning to draw for two years.|learn.jpg
+advanced|my glasses / find / can't / I|I can't find my glasses.|glasses.jpg
+advanced|left / my phone / at home / I|I left my phone at home.|phone.jpg

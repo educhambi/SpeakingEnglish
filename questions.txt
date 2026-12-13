@@ -1,0 +1,103 @@
+# level|question :: guidance for the answer|answers|image
+basic|How are you? :: say that you are fine|I'm fine, thank you./I am fine, thank you.|HowareYouiamfine.jpg
+basic|Are you a student? :: say yes|Yes, I am.|practice.jpg
+basic|Do you like pizza? :: say yes|Yes, I do.|DoYoulikePizza.jpg
+basic|Where are you from? :: say that you are from Bolivia|I'm from Bolivia./I am from Bolivia.|Iamfrombolivia.jpg
+basic|What color is the sky? :: say that it is blue|It's blue./It is blue./The sky is blue.|WhatcoloristheSky.jpg
+basic|Can you swim? :: say yes|Yes, I can.|CanYouSwim.jpg
+basic|Do you have a pet? :: say yes|Yes, I do.|play.jpg
+basic|Is the sun hot? :: say yes|Yes, it is.|Isthesunhot.jpg
+basic|What is this? :: say that it is a key|It's a key./It is a key./This is a key.|key.jpg
+basic|What is this? :: say that it is an apple|It's an apple./It is an apple./This is an apple.|apple.jpg
+basic|What is it? :: say that it is a book|It's a book./It is a book./This is a book.|book.jpg
+basic|What do you see? :: say that you see a chair|I see a chair./It's a chair./It is a chair.|chair.jpg
+basic|What is this? :: say that it is a car|It's a car./It is a car./This is a car.|car.jpg
+basic|What is it? :: say that it is a door|It's a door./It is a door./This is a door.|door.jpg
+basic|What is this? :: say that it is a house|It's a house./It is a house./This is a house.|house.jpg
+basic|What do you see? :: say that you see a table|I see a table./It's a table./It is a table.|table.jpg
+basic|What is it? :: say that it is a clock|It's a clock./It is a clock./This is a clock.|clock.png
+basic|What is this? :: say that it is a phone|It's a phone./It is a phone./This is a phone.|phone.jpg
+basic|What is she doing? :: say that she is reading|She's reading./She is reading./She is reading a book.|read.jpg
+basic|What is she doing? :: say that she is sleeping|She's sleeping./She is sleeping.|sleep.jpg
+basic|What is she doing? :: say that she is dancing|She's dancing./She is dancing.|dance.jpg
+basic|What is she doing? :: say that she is eating|She's eating./She is eating.|eat.jpg
+basic|What is she doing? :: say that she is writing|She's writing./She is writing.|write.jpg
+basic|What is she doing? :: say that she is singing|She's singing./She is singing.|sing.jpg
+basic|What is she doing? :: say that she is running|She's running./She is running.|run.jpg
+basic|What is she doing? :: say that she is listening to music|She's listening to music./She is listening to music./She is listening.|listen.jpg
+basic|What is she doing? :: say that she is teaching|She's teaching./She is teaching.|teach.jpg
+basic|What is she doing? :: say that she is talking on the phone|She's talking on the phone./She is talking on the phone./She is talking.|talk.jpg
+basic|What color is the car? :: say that it is blue|It's blue./It is blue./The car is blue.|car.jpg
+basic|What color is the apple? :: say that it is red|It's red./It is red./The apple is red.|apple.jpg
+basic|What color is the bag? :: say that it is green|It's green./It is green./The bag is green.|bag.png
+basic|What color is the shirt? :: say that it is white|It's white./It is white./The shirt is white.|shirt.jpg
+basic|Is the window open? :: say yes|Yes, it is.|window.jpg
+medium|Where do you live? :: say that you live in a small town|I live in a small town.|house.jpg
+medium|What time do you wake up? :: say that you wake up at seven|I wake up at seven.|clock.png
+medium|What did you do yesterday? :: say that you watched a movie|I watched a movie.|Iwatchedamovie.jpg
+medium|What are you doing now? :: say that you are studying English|I'm studying English./I am studying English.|practice.jpg
+medium|Why are you learning English? :: say that you want to travel|Because I want to travel./I want to travel.|WhyAreYoulearningEnglish.jpg
+medium|How often do you exercise? :: say twice a week|I exercise twice a week.|run.jpg
+medium|What is your favorite food? :: say that it is pasta|My favorite food is pasta.|eat.jpg
+medium|Where were you last night? :: say that you were at home|I was at home.|bed.jpg
+medium|What do you use to write? :: say that you use a pen|I use a pen./I use a pen to write.|pen.jpg
+medium|What do you use to call your friends? :: say that you use your phone|I use my phone./I use my phone to call my friends.|phone.jpg
+medium|Where do you keep your money? :: say that you keep it in your wallet|I keep it in my wallet./I keep my money in my wallet.|wallet.jpg
+medium|What do you carry to school? :: say that you carry a bag|I carry a bag./I carry my bag./I carry a backpack./I carry my backpack.|bag.png
+medium|What do you drink every day? :: say that you drink water|I drink water.|water.jpg
+medium|What do you wear to see better? :: say that you wear glasses|I wear glasses.|glasses.jpg
+medium|What do you do on the computer? :: say that you study English|I study English./I study English on the computer.|computer.jpg
+medium|How do you open the door? :: say that you use a key|I use a key./I use a key to open the door.|door.jpg
+medium|Where do you put your shirt? :: say that you put it in the wardrobe|I put it in the wardrobe./I put it in the closet.|shirt.jpg
+medium|What do you sit on at the table? :: say that you sit on a chair|I sit on a chair.|table.jpg
+medium|What do you drink in the morning? :: say that you drink coffee|I drink coffee./I drink coffee in the morning.|cup.png
+medium|Do you like to read? :: say yes|Yes, I do./Yes, I like to read.|read.jpg
+medium|Can you dance? :: say yes|Yes, I can.|dance.jpg
+medium|What can you see through the window? :: say that you can see the hills|I can see the hills./I can see the mountains./I can see the countryside.|window.jpg
+advanced|What would you do if you won the lottery? :: say that you would travel the world|I would travel the world.|WhatwouldYoudoifYouwonthelottery.jpg
+advanced|Have you ever been to another country? :: say that you have never been abroad|No, I have never been abroad.|Youeverbeentoanothercountry.jpg
+advanced|How long have you been studying English? :: say for two years|I have been studying English for two years.|practice.jpg
+advanced|What do you think about learning online? :: say that it is very convenient|I think it is very convenient.|computer.jpg
+advanced|Could you tell me where the station is? :: say that it is next to the bank|It is next to the bank.|CouldYoutellmethestationis.jpg
+advanced|What are you going to do next weekend? :: say that you are going to visit your family|I am going to visit my family.|house.jpg
+advanced|Do you prefer coffee or tea? :: say that you prefer tea|I prefer tea.|cup.png
+advanced|What was the best day of your life? :: say that it was your birthday|It was my birthday.|ItwasMyBirthday.jpg
+advanced|Would you rather read a book or watch a movie? :: say that you would rather read a book|I would rather read a book./I'd rather read a book.|book.jpg
+advanced|What would you do if you lost your wallet? :: say that you would call the bank|I would call the bank./I'd call the bank.|wallet.jpg
+advanced|What would you do if you lost your keys? :: say that you would ask for help|I would ask for help./I'd ask for help.|key.jpg
+advanced|What have you learned this year? :: say that you have learned to draw|I have learned to draw./I've learned to draw.|learn.jpg
+advanced|How would you like to travel? :: say that you would like to travel by car|I would like to travel by car./I'd like to travel by car.|car.jpg
+advanced|Why do you wear glasses? :: say that you cannot see well without them|I cannot see well without them./I can't see well without them.|glasses.jpg
+# [ask] lines: the student must ASK the question.  [ask] what to ask|the question(s) to write or say|image
+basic|[ask] Ask what this is|What is this?/What's this?|key.jpg
+basic|[ask] Ask someone's name|What is your name?/What's your name?|talk.jpg
+basic|[ask] Ask how someone is|How are you?|dance.jpg
+basic|[ask] Ask where someone is from|Where are you from?|Iamfrombolivia.jpg
+basic|[ask] Ask if someone has a pet|Do you have a pet?/Have you got a pet?|play.jpg
+basic|[ask] Ask what she is doing|What is she doing?/What's she doing?|read.jpg
+basic|[ask] Ask if someone likes apples|Do you like apples?|apple.jpg
+basic|[ask] Ask what color the car is|What color is the car?/What colour is the car?|car.jpg
+basic|[ask] Ask if the window is open|Is the window open?|window.jpg
+basic|[ask] Ask if someone is a student|Are you a student?|practice.jpg
+medium|[ask] Ask what time it is|What time is it?/What's the time?|clock.png
+medium|[ask] Ask where someone lives|Where do you live?|house.jpg
+medium|[ask] Ask how much it costs|How much is it?/How much does it cost?|wallet.jpg
+medium|[ask] Ask what someone is drinking|What are you drinking?|cup.png
+medium|[ask] Ask what someone does every morning|What do you do every morning?|run.jpg
+medium|[ask] Ask if someone can sing|Can you sing?|sing.jpg
+medium|[ask] Ask what someone is reading|What are you reading?|book.jpg
+medium|[ask] Ask whose pen it is|Whose pen is this?/Whose pen is it?|pen.jpg
+medium|[ask] Ask where the key is|Where is the key?/Where's the key?|key.jpg
+medium|[ask] Ask why someone is learning English|Why are you learning English?|learn.jpg
+medium|[ask] Ask if someone likes to dance|Do you like to dance?|dance.jpg
+medium|[ask] Ask what someone wants to eat|What do you want to eat?|eat.jpg
+advanced|[ask] Ask how long someone has lived here|How long have you lived here?|house.jpg
+advanced|[ask] Ask if someone has ever been abroad|Have you ever been abroad?/Have you ever been to another country?|car.jpg
+advanced|[ask] Ask what someone would do if they lost their wallet|What would you do if you lost your wallet?|wallet.jpg
+advanced|[ask] Ask politely to use someone's computer|Could I use your computer, please?/Can I use your computer, please?|computer.jpg
+advanced|[ask] Ask what someone thinks about learning online|What do you think about learning online?|computer.jpg
+advanced|[ask] Ask if someone prefers coffee or tea|Do you prefer coffee or tea?|cup.png
+advanced|[ask] Ask how long someone has been studying English|How long have you been studying English?|practice.jpg
+advanced|[ask] Ask what someone is going to do next weekend|What are you going to do next weekend?|house.jpg
+advanced|[ask] Ask if someone would rather read a book or watch a movie|Would you rather read a book or watch a movie?|book.jpg
+advanced|[ask] Ask politely where the station is|Could you tell me where the station is?/Excuse me, where is the station?|CouldYoutellmethestationis.jpg
