@@ -1,0 +1,29 @@
+title: the little chicks
+artist: 
+level: basic
+audio: Los-Pollitos-Dicen-Pio-Pio-Pio-En-Inglés_MP3_160K_.wav
+# start|end|lyric line|melody   (seconds in the recording; a blank line separates stanzas)
+10.05|13.37|Little chicks are squeaking|
+13.37|16.49|Pio, Pio, Pio|
+16.49|18.72|When they´re really hungry|
+18.72|21.67|They say pio, pio|
+
+22.20|24.44|Mama hen is looking|
+24.44|27.19|For some corn and flour|
+27.19|29.87|To feed all her little chicks|
+29.87|38.14|So there won't be any mixed|
+
+43.55|46.07|Under her big long fat wings|
+46.07|48.59|They sleep very comfortably|
+48.59|51.27|Until a new day will be|
+51.27|53.90|Little chicks will fall asleep|
+
+54.75|57.06|When they wake up in the morn|
+57.06|59.47|All they want is food and corn|
+59.47|62.27|There goes mama hen again|
+62.27|65.67|Taking care and feeding them|
+
+76.79|79.61|Under her big long fat wings|
+79.61|82.62|They sleep very comfortably|
+82.62|85.85|Until a new day will be|
+85.85|91.65|Little chicks will fall asleep|

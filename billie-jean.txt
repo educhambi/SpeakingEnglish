@@ -1,0 +1,76 @@
+title: Billie Jean
+artist: Michael Jackson
+level: advanced
+audio: Michael-Jackson-Billie-Jean-_Official-Audio__MP3_160K_.wav
+# start|end|lyric line|melody   (seconds in the recording; a blank line separates stanzas)
+29.16|33.73|She was more like a beauty queen from a movie scene|
+33.73|39.07|I said, "Don't mind, but what do you mean, I am the one|
+39.07|43.70|Who will dance on the floor in the round?"|
+43.70|46.87|She said I am the one|
+
+47.40|54.02|Who will dance on the floor in the round|
+54.02|58.23|She told me her name was Billie Jean as she caused a scene|
+58.23|63.50|Then every head turned with eyes that dreamed of bein' the one|
+63.50|70.21|Who will dance on the floor in the round|
+
+70.23|73.98|People always told me, "Be careful of what you do|
+73.98|78.57|Don't go around breakin' young girls' hearts" (hee-hee)|
+78.57|82.87|And mother always told me, "Be careful of who you love|
+82.87|84.49|And be careful of what you do (oh-oh)|
+
+84.83|87.28|'Cause the lie becomes the truth" (oh-oh), hey-ey|
+87.28|89.42|Billie Jean is not my lover|
+89.42|95.94|She's just a girl who claims that I am the one (oh, baby)|
+95.94|101.46|But the kid is not my son (hoo)|
+
+101.55|104.41|She says I am the one (oh, baby)|
+104.41|111.46|But the kid is not my son (hee-hee-hee, no-no, hee-hee-hee, hoo)|
+111.46|115.79|For forty days and for forty nights, law was on her side|
+115.79|120.17|But who can stand when she's in demand? Her schemes and plans|
+
+121.74|126.10|'Cause we danced on the floor in the round (hee)|
+126.10|128.69|So take my strong advice|
+128.69|133.11|Just remember to always think twice|
+133.11|134.76|(Do think twice) do think twice (ah-hoo)|
+
+135.18|140.26|She told my baby we'd danced 'til three, then she looked at me|
+140.26|145.76|Then showed a photo of a baby cryin', his eyes were like mine (oh, no)|
+145.76|150.54|Go and dance on the floor in the round, baby (ooh, hee-hee-hee)|
+150.54|155.84|People always told me, "Be careful of what you do|
+
+156.37|158.70|And don't go around breakin' young girls' hearts" (don't break no hearts, hee-hee)|
+158.70|160.82|But she came and stood right by me|
+160.82|162.31|Just the smell of sweet perfume|
+164.31|167.65|This happened much too soon|
+
+167.66|168.47|She called me to her room, hey-ey|
+168.47|173.24|Billie Jean is not my lover (hoo)|
+173.24|178.36|She's just a girl who claims that I am the one|
+178.36|181.36|But the kid is not my son|
+
+185.01|189.52|Billie Jean is not my lover|
+189.52|194.55|She's just a girl who claims that I am the one|
+194.55|197.29|But the kid is not my son (no, no)|
+
+200.02|203.05|She says I am the one|
+203.05|218.15|But the kid is not my son (no, hee-hee-ho, hee-hee-hee)|
+224.96|226.39|She says I am the one|
+
+227.77|233.09|But the kid is not my son (no-no-no, hoo, oh)|
+233.09|238.63|Billie Jean is not my lover|
+238.63|243.11|She's just a girl who claims that I am the one (you know what you did to me, baby)|
+243.11|247.54|But the kid is not my son|
+
+248.81|251.13|She says I am the one (no)|
+251.13|253.98|But the kid is not my son (no-no-no-no)|
+253.98|259.16|She says I am the one (you know what you did)|
+
+259.02|266.53|She says he is my son (breakin' my heart, babe)|
+266.53|268.28|She says I am the one|
+268.28|271.83|Billie Jean is not my lover|
+271.83|273.29|Billie Jean is not my lover|
+
+275.59|279.50|Billie Jean is not my lover|
+279.50|283.56|Billie Jean is not my lover (don't call me Billie Jean, hoo)|
+283.56|286.97|Billie Jean is not my lover|
+286.97|291.28|Billie Jean is not- (hee)|

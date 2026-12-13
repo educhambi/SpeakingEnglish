@@ -1,0 +1,34 @@
+title: Twinkle, Twinkle, Little Star
+artist: Traditional (public domain)
+level: basic
+audio: Children_s-Song-Twinkle-Twinkle-Little-Star_MP3_160K_.wav
+# start|end|lyric line|melody   (seconds in the recording; a blank line separates stanzas)
+8.46|13.09|Twinkle, twinkle, little star|
+13.09|17.58|how I wonder what you are.|
+17.58|21.71|Up above the world so high|
+21.71|26.14|like a diamond in the sky.|
+
+26.78|30.77|Twinkle, twinkle, little star|
+30.77|35.02|how I wonder what you are|
+35.02|39.30|When the blazing sun is set|
+39.30|43.37|and the grass with dew is wet.|
+
+43.39|48.56|Then you show your little light|
+48.56|52.89|twinkle, twinkle all the night.|
+52.89|57.57|Twinkle, twinkle little star|
+57.57|61.75|how I wonder what you are.|
+
+62.40|66.78|Then the traveler in the dark|
+66.78|70.71|thanks you for your tiny spark.|
+70.71|75.06|How could he see where to go|
+75.06|79.74|if you did not twinkle so|
+79.74|84.15|Twinkle, twinkle little star|
+84.15|88.24|how I wonder what you are.|
+
+88.84|92.97|As your bright and tiny spark|
+92.97|97.07|lights the traveler in the dark|
+97.07|102.01|though I know not what you are|
+102.01|106.18|twinkle, twinkle, little star.|
+
+106.74|110.82|Twinkle, twinkle, little star|
+110.82|116.51|how I wonder what you are.|

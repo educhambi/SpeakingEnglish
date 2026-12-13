@@ -1,0 +1,65 @@
+title: Let It Go
+artist: Frozen (Disney)
+level: medium
+audio: Idina-Menzel-Let-It-Go-_from-_Frozen__-_Audio__MP3_160K_.wav
+# start|end|lyric line|melody   (seconds in the recording; a blank line separates stanzas)
+13.90|17.34|The snow glows white on the mountain tonight|
+17.35|20.28|Not a footprint to be seen|
+20.29|23.78|A kingdom of isolation|
+23.79|27.06|And it looks like I'm the queen|
+
+27.91|30.96|The wind is howling|
+30.96|35.20|Like this swirling storm inside|
+35.20|37.69|Couldn't keep it in|
+37.69|41.11|Heaven knows I tried|
+
+41.81|46.26|Don't let them in, don't let them see|
+46.26|49.53|Be the good girl you always have to be|
+49.53|51.47|Conceal, don't feel|
+51.47|55.77|Don't let them know|
+55.77|58.90|Well, now they know|
+
+59.39|62.50|Let it go, let it go|
+62.50|66.24|Can't hold it back anymore|
+66.24|69.63|Let it go, let it go|
+69.63|73.61|Turn away and slam the door|
+73.61|76.61|I don't care|
+76.61|80.27|What they're going to say|
+80.27|84.30|Let the storm rage on|
+
+84.32|86.81|The cold never bothered me anyway|
+
+88.16|94.52|It's funny how some distance|
+94.52|98.05|Makes everything seem small|
+98.05|101.22|And the fears that once controlled me|
+101.22|104.59|Can't get to me at all|
+
+105.11|109.43|It's time to see what I can do|
+109.43|112.71|To test the limits and break through|
+112.71|114.58|No right, no wrong|
+114.59|117.31|No rules for me|
+117.31|118.98|I'm free|
+
+121.03|124.28|Let it go, let it go|
+124.28|127.53|I am one with the wind and sky|
+127.53|130.75|Let it go, let it go|
+130.75|134.67|You'll never see me cry|
+134.67|137.35|Here I stand|
+137.35|141.72|And here I'll stay|
+141.72|145.79|Let the storm rage on|
+
+153.59|158.50|My power flurries through the air into the ground|
+158.50|167.30|My soul is spiraling in frozen fractals all around|
+167.30|172.94|And one thought crystallizes like an icy blast|
+172.94|177.12|I'm never going back|
+177.12|181.89|The past is in the past|
+
+182.36|185.67|Let it go, let it go|
+185.67|189.18|And I'll rise like the break of dawn|
+189.18|192.55|Let it go, let it go|
+192.55|196.54|That perfect girl is gone|
+196.54|199.28|Here I stand|
+199.28|204.91|In the light of day|
+204.91|210.57|Let the storm rage on|
+
+210.90|212.60|The cold never bothered me anyway|
